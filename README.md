@@ -141,8 +141,8 @@ numpy>=1.24.0
 ### 1. Clone the Repository
 
 ```bash
-git clone <repo-url>
-cd ai-meeting-summarizer
+git clone https://github.com/Sagar-R26/AI-Meeting-Summarizer.git
+cd AI-Meeting-Summarizer
 ```
 
 ### 2. Install Python Dependencies
